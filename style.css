@@ -1,0 +1,292 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+.open-sans-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Shared style */
+.text-primary {
+  color: #fd6e0a;
+}
+.btn {
+  font-size: 20px;
+  font-weight: 500;
+  padding: 12px 30px;
+  color: #fff;
+  background-color: #fd6e0a;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+.btn2 {
+  font-size: 20px;
+  font-weight: 500;
+  padding: 12px 30px;
+  color: #fd6e0a;
+  cursor: pointer;
+  border: 1px solid #fd6e0a;
+  border-radius: 5px;
+  background-color: #fff8f3;
+}
+.title {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.description {
+  font-size: 15px;
+  color: #353535dc;
+  margin-bottom: 20px;
+}
+.service-box {
+  box-shadow: 2px 2px 6px #c8c8c8;
+  border-radius: 5px;
+  padding: 35px 30px;
+  margin-right: 20px;
+}
+/* header  */
+header {
+  height: 700px;
+  background-color: #fff8f3;
+  position: relative;
+}
+nav {
+  height: 10%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.nav-title {
+  font-size: 45px;
+  font-weight: 800;
+}
+.nav-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+.nav-menu li {
+  margin: 10px 20px;
+}
+.nav-menu li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* header content  */
+.developer-img img {
+  width: 80px;
+  position: absolute;
+  left: 40px;
+  top: 40px;
+}
+
+.Iam-header {
+  height: 90%;
+  background-image: url("images/header_bg.png");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  display: flex;
+}
+.Iam-header .about-me-header {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.greeting {
+  font-size: 40px;
+  font-weight: 400;
+}
+.my-name {
+  font-size: 70px;
+  font-weight: 700;
+}
+.Iam-header .my-introduction .btns {
+  margin: 20px 0;
+}
+.Iam-header .my-introduction .btns button {
+  margin-right: 15px;
+}
+.Iam-header .my-photo {
+  width: 50%;
+  height: auto;
+}
+.Iam-header .my-photo .img {
+  height: 100%;
+  background-image: url("images/hardy.png");
+  background-repeat: no-repeat;
+  margin-right: 50px;
+  background-position: bottom right;
+  background-size: contain;
+}
+
+/* about me  */
+.about-me {
+  background-color: #fff8f3;
+  max-width: 1140px;
+  margin: 130px auto;
+  padding: 130px 0;
+}
+.about-me-content {
+  margin: 0 150px;
+  border: 1px solid #000;
+  text-align: center;
+}
+.about-me-content table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+.about-me-content table .tr1 {
+  font-size: 16px;
+  color: #353535dc;
+}
+.about-me-content table .tr2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+.services {
+  max-width: 1140px;
+  margin: 130px auto;
+}
+.services > .title,
+.services > .description {
+  text-align: center;
+}
+.services > .description {
+  margin-bottom: 50px;
+  padding: 10px 20px;
+}
+.programming-service {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* resume summary  */
+
+.resume-summary {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.resume-summary > .title {
+  text-align: center;
+  margin-bottom: 100px;
+}
+.edu-and-experience {
+  margin: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.education hr,
+.experience hr {
+  width: 97%;
+  margin-bottom: 20px;
+}
+.msc {
+  margin-right: 22px;
+}
+.edu-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.msc .msc-degree,
+.dev .dev-post {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.msc .university,
+.dev .dev-place {
+  font-size: 15px;
+  color: #353535dc;
+  margin-bottom: 20px;
+}
+.resume-summary .btn {
+  margin-bottom: 30px;
+}
+
+/* contact section  */
+footer {
+  margin-top: 50px;
+}
+.contact-section {
+  padding: 50px 20px;
+  background-color: #fff8f3;
+}
+.contact-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  /* justify-content: space-between; */
+}
+
+/* contact section left  */
+.social-links {
+  width: 50%;
+}
+.social-links ul {
+  list-style: none;
+  display: flex;
+}
+.social-links ul li {
+  margin-right: 25px;
+  margin-left: 3px;
+}
+.social-links ul li a {
+  text-decoration: none;
+}
+.social-links ul li a i {
+  font-size: 20px;
+  color: #fd6e0a;
+  transition: color 0.3s;
+}
+.social-links ul .fb:hover a i {
+  color: #1877f2;
+}
+.social-links ul .tw:hover a i {
+  color: #1da1f2;
+}
+.social-links ul .ins:hover a i {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* contact section right  */
+
+.message-box {
+  margin-left: 50px;
+  display: flex;
+  flex-direction: column;
+}
+.message-box input,
+textarea {
+  width: 400px;
+  height: 60px;
+  border: none;
+  padding: 0 15px;
+  border-radius: 5px;
+  margin-bottom: 12px;
+}
+.message-box #msg {
+  height: 150px;
+  padding-top: 10px;
+}
+.message-box input[type="button"] {
+  width: 130px;
+}
